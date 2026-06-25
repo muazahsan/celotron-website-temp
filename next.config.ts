@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
   // Set basePath for GitHub Pages unless it's a custom domain
   basePath: isProd ? '/celotron-website-temp' : '',
   assetPrefix: isProd ? '/celotron-website-temp' : '',
+  allowedDevOrigins: ['172.30.203.117'],
+  serverExternalPackages: ['lightningcss'],
 };
 
 export default nextConfig;
